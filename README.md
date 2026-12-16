@@ -1,52 +1,44 @@
 # James Richardson
 
-infrastructure · emerging technology · technical strategy
+financial infrastructure · technical strategy · open systems
 
-Building systems that reduce friction, expand access,  
-and help teams navigate technical complexity.
+I work with founders and early-stage teams on regulated and operationally complex systems. My background spans fintech, payments, infrastructure, and engineering leadership.
 
-![Fintech](https://img.shields.io/badge/Fintech-Infrastructure-black?style=flat-square)
-![Engineering](https://img.shields.io/badge/Engineering-Leadership-black?style=flat-square)
-![Systems](https://img.shields.io/badge/Open-Systems-black?style=flat-square)
-![Compliance](https://img.shields.io/badge/Operational-Compliance-black?style=flat-square)
+Much of that work starts with uncertainty: what needs to be true, what can be tested, and which decisions will become expensive to reverse.
 
-Technology executive and systems-focused operator working across fintech, payments, infrastructure, and emerging technology.
+## Areas of interest
 
-I work with founders and early-stage teams navigating complex technical, operational, and regulatory environments — helping translate ambitious ideas into practical, scalable, and durable systems.
+- Programmable financial infrastructure, digital payments, and settlement.
+- Tokenized assets and ownership that is portable and programmable.
+- Startup validation, technical strategy, and organizational design.
+- Open systems and decentralized coordination.
 
----
+## How I work
 
-## Current Focus
+Technology is most valuable when it reduces friction, expands access, and increases agency.
 
-- programmable financial infrastructure
-- digital payments and settlement systems
-- tokenized assets and ownership systems
-- startup validation and technical strategy
-- engineering leadership and organizational design
-- open systems and decentralized coordination
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/workflow-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile/workflow-light.svg">
+  <img src="assets/profile/workflow-light.svg" alt="Intended workflow: Frame, then Test, then Build, then Run." width="640" height="136">
+</picture>
 
----
+An intended workflow, grounded in four principles:
 
-## Philosophy
+- **Clarity:** frame the problem, constraints, and decisions before choosing a solution.
+- **Evidence:** test the important assumptions before increasing investment.
+- **Simplicity:** build the smallest useful system, with room to evolve.
+- **Ownership:** name who runs the system, handles exceptions, and decides when to stop.
 
-Technology is most valuable when it reduces friction,  
-expands access, and increases agency.
+Transparency and clear communication hold the work together.
 
-Strong systems — technical or human —  
-are built through transparency, ownership,  
-and clear communication.
+For a practical reference, [Launch Is a Confidence Threshold](https://jamesernet.com/field-notes/regulated-product-rollout/) walks through the evidence a regulated product needs before scaling.
 
----
+## Building at
 
-## Currently Building
-
-- [EmergentLabs](https://github.com/emergent-possibilities) — a small lab of engineers and designers building practical tools, in the open where we can. Lately: digital payments, tokenized assets, and decentralized escrow.
-- [BridgeSafe](https://github.com/BridgeSafe) — regulated, compliant infrastructure for large cryptocurrency transactions.
-
----
+- [Emergent Labs](https://github.com/emergent-possibilities) — a small lab of engineers and designers building practical tools, in the open where we can.
+- [BridgeSafe](https://bridgesafe.co) — verification and transaction coordination for crypto-funded real estate.
 
 ## Elsewhere
 
-- Website: https://jamesernet.com
-- LinkedIn: https://linkedin.com/in/jamesernet
-- GitHub: https://github.com/jamesernet
+[Website](https://jamesernet.com) · [LinkedIn](https://linkedin.com/in/jamesernet)
