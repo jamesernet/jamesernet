@@ -36,8 +36,8 @@ For a practical reference, [Launch Is a Confidence Threshold](https://jamesernet
 
 ## Building at
 
-- [Emergent Labs](https://github.com/emergent-possibilities) — a small lab of engineers and designers building practical tools, in the open where we can.
-- [BridgeSafe](https://bridgesafe.co) — verification and transaction coordination for crypto-funded real estate.
+- [Emergent Labs](https://github.com/emergent-possibilities) — Building interesting tools and solving practical problems.
+- [BridgeSafe](https://bridgesafe.co) — Bringing Bitcoin into real-world use, where my interests in fintech, open systems, and making capital more accessible meet.
 
 ## Elsewhere
 
