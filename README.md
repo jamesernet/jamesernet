@@ -1,52 +1,28 @@
 # James Richardson
 
-infrastructure · emerging technology · technical strategy
+engineering · open systems · emerging technology
 
-Building systems that reduce friction, expand access,  
-and help teams navigate technical complexity.
+I’m an engineer and an optimistic futurist. I’m drawn to technology that makes capital, knowledge, and ownership easier to access.
 
-![Fintech](https://img.shields.io/badge/Fintech-Infrastructure-black?style=flat-square)
-![Engineering](https://img.shields.io/badge/Engineering-Leadership-black?style=flat-square)
-![Systems](https://img.shields.io/badge/Open-Systems-black?style=flat-square)
-![Compliance](https://img.shields.io/badge/Operational-Compliance-black?style=flat-square)
+My background spans fintech, payments, and infrastructure, including work in regulated environments. I work across architecture, technical strategy, and engineering leadership, alongside founders and early-stage teams.
 
-Technology executive and systems-focused operator working across fintech, payments, infrastructure, and emerging technology.
+## Questions I keep exploring
 
-I work with founders and early-stage teams navigating complex technical, operational, and regulatory environments — helping translate ambitious ideas into practical, scalable, and durable systems.
+- How might longer lives and wider access to tools and knowledge change what we can create—and what it means to be human?
+- How can we codify shared rules so people can verify how they’re applied and vote directly on changing them?
+- What might everyday life and economic security look like in the information age—and how might the roles of individuals and nation-states change?
 
----
+## What I care about
 
-## Current Focus
+Technology is most valuable when it reduces friction, expands access, and increases agency.
 
-- programmable financial infrastructure
-- digital payments and settlement systems
-- tokenized assets and ownership systems
-- startup validation and technical strategy
-- engineering leadership and organizational design
-- open systems and decentralized coordination
+Strong systems — technical or human — are built through transparency, ownership, and clear communication.
 
----
+## Building at
 
-## Philosophy
-
-Technology is most valuable when it reduces friction,  
-expands access, and increases agency.
-
-Strong systems — technical or human —  
-are built through transparency, ownership,  
-and clear communication.
-
----
-
-## Currently Building
-
-- [EmergentLabs](https://github.com/emergent-possibilities) — a small lab of engineers and designers building practical tools, in the open where we can. Lately: digital payments, tokenized assets, and decentralized escrow.
-- [BridgeSafe](https://github.com/BridgeSafe) — regulated, compliant infrastructure for large cryptocurrency transactions.
-
----
+- [Emergent Labs](https://github.com/emergent-possibilities) — Building interesting tools and solving practical problems.
+- [BridgeSafe](https://bridgesafe.co) — Bringing Bitcoin into real-world use, where my interests in fintech, open systems, and making capital more accessible meet.
 
 ## Elsewhere
 
-- Website: https://jamesernet.com
-- LinkedIn: https://linkedin.com/in/jamesernet
-- GitHub: https://github.com/jamesernet
+[Website](https://jamesernet.com) · [LinkedIn](https://linkedin.com/in/jamesernet)
