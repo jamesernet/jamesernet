@@ -10,10 +10,10 @@ financial infrastructure, technical leadership, and open systems. Keep the
 profile compact; replace repetition before adding sections. Tool showcases
 belong on the Emergent Labs profile.
 
-The canonical [voice](https://github.com/jamesernet/agent-harness/blob/main/brand/voice-and-style.md)
-and [personal context](https://github.com/jamesernet/agent-harness/blob/main/brand/about-me.md)
-live in agent-harness. Consult them for content changes; this README is written
-for GitHub rather than synchronized with the personal website.
+The personal [voice](https://jamesernet.com/lib/voice-and-style/) is maintained
+in the website repository. The [personal context](https://github.com/jamesernet/agent-harness/blob/main/brand/about-me.md)
+remains in agent-harness. Consult them for content changes; this README is
+written for GitHub rather than synchronized with the personal website.
 
 Check organization descriptions against their public pages. Describe current
 work precisely; regulatory status, licenses, customers, and outcomes need
@@ -21,11 +21,10 @@ explicit public support.
 
 ## Visuals
 
-Read the harness visualization standard and this repository's
-[differences](docs/standards/visualization.md) before changing the graphic.
-Editable SVGs and their provenance live in [assets/profile](assets/profile/README.md).
-Keep light and dark variants together and inspect both at desktop and mobile
-widths. The prose below the image supplies its text equivalent.
+The profile does not require a graphic. Add one only when it communicates
+something specific that the prose cannot. Read the harness visualization
+standard before introducing a visual, keep editable sources and provenance
+with it, and inspect GitHub rendering at desktop and mobile widths.
 
 ## Work tracking and checks
 
