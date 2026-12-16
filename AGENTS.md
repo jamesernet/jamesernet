@@ -29,9 +29,8 @@ with it, and inspect GitHub rendering at desktop and mobile widths.
 ## Work tracking and checks
 
 [GitHub Issues](https://github.com/jamesernet/jamesernet/issues) holds briefs
-and handoffs. Issue [#3](https://github.com/jamesernet/jamesernet/issues/3) tracks
-the profile refresh; [#2](https://github.com/jamesernet/jamesernet/issues/2)
-tracks harness alignment. Working notes and rendered review previews stay local.
+and handoffs. Read the current ticket before starting work and put handoffs
+in its comments. Working notes and rendered review previews stay local.
 
 Run the repository check with Python 3.11 or newer:
 
