@@ -17,4 +17,4 @@ Here on GitHub, I maintain [agent-harness](https://github.com/jamesernet/agent-h
 rules, skills, and checks for coding agents—and share tools and ideas as they
 develop.
 
-[Website](https://jamesernet.com/) · [LinkedIn](https://linkedin.com/in/jamesernet) · [Field notes](https://jamesernet.com/field-notes/) · [Contact](https://jamesernet.com/contact/)
+[Field notes](https://jamesernet.com/field-notes/) | [My setup](https://jamesernet.com/setup/) | [Collaboration](https://jamesernet.com/contact/)
