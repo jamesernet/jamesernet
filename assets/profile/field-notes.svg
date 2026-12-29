@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="148" height="44" viewBox="0 0 148 44" role="img" aria-labelledby="title">
+  <title id="title">Field notes</title>
+  <!-- Draft, 2026-12-28. Editable original; link destination is owned by README.md. -->
+  <rect x="0.75" y="0.75" width="146.5" height="42.5" rx="6" fill="#131920" stroke="#B89A6B" stroke-width="1.5"/>
+  <text x="14" y="27" font-family="Menlo,Consolas,monospace" font-size="14" fill="#E6EAF0">Field notes</text>
+  <path d="M124 18l4 4-4 4" fill="none" stroke="#B89A6B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

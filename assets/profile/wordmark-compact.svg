@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="180" viewBox="0 0 760 180" role="img" aria-labelledby="title desc">
+  <title id="title">jamesernet</title>
+  <desc id="desc">The Jamesernet handle as a terminal prompt, for smaller screens.</desc>
+  <!-- Draft, 2026-12-28. Editable original; compact counterpart to wordmark.svg. -->
+  <rect x="0.75" y="0.75" width="758.5" height="178.5" rx="10" fill="#131920" stroke="#454D59" stroke-width="1.5"/>
+  <path d="M28 162H732" stroke="#B89A6B" stroke-width="2"/>
+  <g font-family="Menlo,Consolas,monospace" font-size="64">
+    <text x="130" y="112" fill="#B89A6B">&gt;</text>
+    <text x="207" y="112" fill="#E6EAF0">jamesernet</text>
+    <text x="592" y="112" fill="#B89A6B">_</text>
+  </g>
+</svg>
