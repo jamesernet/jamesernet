@@ -8,13 +8,14 @@ the systems.
 I’m building at [Emergent Labs](https://emergentlabs.xyz/) and
 [BridgeSafe](https://bridgesafe.co/).
 
-## Current interests and focus
+## Current focus
 
-- Payments, settlement, and programmable financial infrastructure.
-- Digital assets and more portable forms of ownership.
-- Open systems and decentralized coordination.
-- Developer tools, coding agents, and better engineering workflows.
-- Early-stage products, architecture, and growing engineering teams.
+- programmable financial infrastructure
+- digital payments and settlement systems
+- tokenized assets and ownership systems
+- startup validation and technical strategy
+- engineering leadership and organizational design
+- open systems and decentralized coordination
 
 ## From the notebook
 
