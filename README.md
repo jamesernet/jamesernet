@@ -5,8 +5,10 @@ financial infrastructure, open systems, and early-stage products. I work
 with teams from the first technical decisions through building and running
 the systems.
 
-I’m building at [Emergent Labs](https://emergentlabs.xyz/) and
-[BridgeSafe](https://bridgesafe.co/).
+I’m building at [Emergent Labs](https://www.emergentlabs.xyz), architecting at
+[Verse Labs](https://verselabs.us), innovating at
+[BridgeSafe](https://www.bridgesafe.co), and optimizing growth systems at
+[Moore Runway](https://moorerunway.com).
 
 ## Current focus
 
